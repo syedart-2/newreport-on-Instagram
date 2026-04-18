@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Towards Eternity · Instagram 14-Month Report</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Tahoma, sans-serif; background: #0a0a14; color: #e0e0e0; min-height: 100vh; padding: 20px 16px; line-height: 1.5; }
+.wrap { max-width: 960px; margin: 0 auto; }
+
+/* Header - Instagram themed (pink/purple gradient) */
+.header { text-align: center; padding: 34px 20px; background: linear-gradient(135deg, #2a0d1e 0%, #1a0d2a 100%); border-radius: 14px; border: 1px solid #ec489930; margin-bottom: 24px; }
+.header h1 { font-size: 28px; font-weight: 700; color: #fff; margin-bottom: 6px; }
+.header .sub { font-size: 11px; color: #ec4899; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 4px; }
+.header .date { font-size: 12px; color: #888; margin-top: 8px; }
+
+.toc { background: #12121e; border-radius: 10px; padding: 16px 20px; margin-bottom: 24px; }
+.toc-title { font-size: 12px; color: #888; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+.toc-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.toc-item { font-size: 11px; color: #aaa; padding: 4px 10px; background: #1a1a2e; border-radius: 4px; }
+
+/* Section */
+.section { margin-bottom: 32px; }
+.section-title { font-size: 20px; font-weight: 700; color: #fff; margin-bottom: 4px; padding-bottom: 8px; border-bottom: 2px solid #ec4899; }
+.section-sub { font-size: 12px; color: #888; margin-bottom: 16px; }
+
+/* KPI Grid */
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin-bottom: 16px; }
+.kpi { background: #12121e; border-radius: 10px; padding: 16px; }
+.kpi-label { font-size: 10px; color: #888; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+.kpi-value { font-size: 24px; font-weight: 700; color: #fff; line-height: 1.1; }
+.kpi-sub { font-size: 10px; color: #666; margin-top: 4px; }
+.kpi.hero { background: linear-gradient(135deg, #2a0d1e 0%, #12121e 100%); border: 1px solid #ec489930; }
+.kpi.hero .kpi-value { color: #ec4899; font-size: 32px; }
+
+/* Table */
+.table-wrap { overflow-x: auto; background: #12121e; border-radius: 10px; margin-bottom: 12px; }
+.table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.table th { background: #1a1a2e; color: #ec4899; padding: 10px 12px; text-align: left; font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; white-space: nowrap; }
+.table td { padding: 10px 12px; border-bottom: 1px solid #1a1a2e; white-space: nowrap; }
+.table tr:last-child td { border-bottom: none; }
+.table td.right { text-align: right; font-weight: 600; color: #fff; }
+.table td.green { color: #4ade80; font-weight: 700; }
+.table td.red { color: #ef4444; font-weight: 700; }
+.table td.yellow { color: #facc15; font-weight: 700; }
+.table td.muted { color: #666; }
+
+/* Cards */
+.issue { background: #2a0d0d; border-left: 3px solid #ef4444; border-radius: 8px; padding: 14px 16px; margin-bottom: 10px; }
+.issue-title { font-size: 13px; font-weight: 700; color: #ef4444; margin-bottom: 4px; }
+.issue-text { font-size: 12px; color: #ccc; }
+
+.win { background: #0d2a1a; border-left: 3px solid #4ade80; border-radius: 8px; padding: 14px 16px; margin-bottom: 10px; }
+.win-title { font-size: 13px; font-weight: 700; color: #4ade80; margin-bottom: 4px; }
+.win-text { font-size: 12px; color: #ccc; }
+
+.suggest { background: #1a1a2e; border-left: 3px solid #facc15; border-radius: 8px; padding: 14px 16px; margin-bottom: 10px; }
+.suggest-title { font-size: 13px; font-weight: 700; color: #facc15; margin-bottom: 4px; }
+.suggest-text { font-size: 12px; color: #ccc; }
+
+.note { background: #2a0d1e; border-left: 3px solid #ec4899; border-radius: 8px; padding: 14px 16px; margin-bottom: 10px; font-size: 12px; color: #ccc; line-height: 1.7; }
+.note strong { color: #fff; }
+
+.footer { text-align: center; padding: 24px 0; font-size: 10px; color: #444; }
+
+@media (max-width: 700px) {
+  .header h1 { font-size: 22px; }
+  .kpi-value { font-size: 20px; }
+  .kpi.hero .kpi-value { font-size: 26px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- Header -->
+<div class="header">
+  <div class="sub">Instagram Performance Report</div>
+  <h1>Towards Eternity · Instagram</h1>
+  <div class="date">14-month analysis · January 2025 – April 13, 2026</div>
+</div>
+
+<div class="toc">
+  <div class="toc-title">Contents</div>
+  <div class="toc-list">
+    <span class="toc-item">1. Executive Summary</span>
+    <span class="toc-item">2. Per Page Performance</span>
+    <span class="toc-item">3. Quarterly Trends</span>
+    <span class="toc-item">4. Engagement Analysis</span>
+    <span class="toc-item">5. Best Posting Days</span>
+    <span class="toc-item">6. Critical Issues</span>
+    <span class="toc-item">7. Wins</span>
+    <span class="toc-item">8. Action Plan</span>
+    <span class="toc-item">9. May–July Goal</span>
+  </div>
+</div>
+
+<!-- Executive Summary -->
+<div class="section">
+  <div class="section-title">1. Executive Summary</div>
+  <div class="section-sub">Instagram across all 11 pages · Jan 2025 to April 2026</div>
+  
+  <div class="kpi-grid">
+    <div class="kpi hero">
+      <div class="kpi-label">Total Views</div>
+      <div class="kpi-value">138M</div>
+      <div class="kpi-sub">14 months · all pages</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Total Engagement</div>
+      <div class="kpi-value">14.4M</div>
+      <div class="kpi-sub">Likes + comments + shares + saves</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Total Shares</div>
+      <div class="kpi-value">4.85M</div>
+      <div class="kpi-sub">Strongest viral signal in 2026</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Posts Published</div>
+      <div class="kpi-value">4,788</div>
+      <div class="kpi-sub">Across 11 pages</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Best Page</div>
+      <div class="kpi-value">Persian</div>
+      <div class="kpi-sub">39.6M views</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Current Trajectory</div>
+      <div class="kpi-value" style="color:#ef4444">Declining</div>
+      <div class="kpi-sub">79% below Q3 2025 peak</div>
+    </div>
+  </div>
+
+  <div class="note">
+    <strong>Key finding:</strong> Instagram peaked spectacularly in Q3 2025 (61.7M views) and has been declining since. Persian and Uzbek dominate with nearly 40M views each over 14 months — 56% of all network views. Hindi has the highest engagement (16.07%) but lowest volume relative to potential. Unlike Facebook which is trending up, Instagram needs a strategy reset. This is an algorithm shift that hit every single page simultaneously, not a content quality issue.
+  </div>
+</div>
+
+<!-- Per Page Performance -->
+<div class="section">
+  <div class="section-title">2. Per Page Performance · 14 Months</div>
+  <div class="section-sub">All metrics per page sorted by views</div>
+  
+  <div class="table-wrap">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Page</th>
+          <th style="text-align:right">Posts</th>
+          <th style="text-align:right">Views</th>
+          <th style="text-align:right">Likes</th>
+          <th style="text-align:right">Comments</th>
+          <th style="text-align:right">Shares</th>
+          <th style="text-align:right">Saves</th>
+          <th style="text-align:right">Engagement</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>🇮🇷 Persian</td><td class="right">471</td><td class="right green">39.6M</td><td class="right">2.7M</td><td class="right">53K</td><td class="right">1.18M</td><td class="right">263K</td><td class="right green">10.56%</td></tr>
+        <tr><td>🇺🇿 Uzbek</td><td class="right">477</td><td class="right green">37.7M</td><td class="right">2.9M</td><td class="right">52K</td><td class="right">1.24M</td><td class="right">158K</td><td class="right green">11.63%</td></tr>
+        <tr><td>🇵🇰 Urdu</td><td class="right">498</td><td class="right">26.1M</td><td class="right">1.7M</td><td class="right">20K</td><td class="right">735K</td><td class="right">140K</td><td class="right yellow">9.82%</td></tr>
+        <tr><td>🇷🇺 Russian</td><td class="right">509</td><td class="right">13.5M</td><td class="right">897K</td><td class="right">16K</td><td class="right">246K</td><td class="right">75K</td><td class="right yellow">9.12%</td></tr>
+        <tr><td>🇧🇩 Bangla</td><td class="right">446</td><td class="right">9.2M</td><td class="right">657K</td><td class="right">6K</td><td class="right">119K</td><td class="right">39K</td><td class="right yellow">8.88%</td></tr>
+        <tr><td>🌍 Arabic</td><td class="right">500</td><td class="right">5.9M</td><td class="right">343K</td><td class="right">8K</td><td class="right">69K</td><td class="right">23K</td><td class="right">7.51%</td></tr>
+        <tr><td>🇮🇳 Hindi</td><td class="right">460</td><td class="right">4.6M</td><td class="right">458K</td><td class="right">6K</td><td class="right">258K</td><td class="right">18K</td><td class="right green">16.07%</td></tr>
+        <tr><td>🇩🇪 Deutsch</td><td class="right">480</td><td class="right">1.4M</td><td class="right">48K</td><td class="right">1.1K</td><td class="right">6.6K</td><td class="right">7.5K</td><td class="right red">4.63%</td></tr>
+        <tr><td>🇫🇷 Français</td><td class="right">454</td><td class="right">235K</td><td class="right">8.7K</td><td class="right">138</td><td class="right">662</td><td class="right">884</td><td class="right red">4.42%</td></tr>
+        <tr><td>🇪🇸 Español</td><td class="right">301</td><td class="right">71K</td><td class="right">2.4K</td><td class="right">97</td><td class="right">173</td><td class="right">383</td><td class="right red">4.36%</td></tr>
+        <tr><td>🇮🇩 Indonesian</td><td class="right">192</td><td class="right muted">24K</td><td class="right">923</td><td class="right">35</td><td class="right">19</td><td class="right">38</td><td class="right muted">4.18%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note">
+    <strong>The top-heavy reality:</strong> Persian + Uzbek + Urdu = 103.4M views — that's 75% of all Instagram views from just 3 pages. The other 8 pages combined bring 34M. Instagram is even more concentrated than Facebook. If we lose one of the top 3, the network takes a huge hit.
+  </div>
+</div>
+
+<!-- Quarterly Trends -->
+<div class="section">
+  <div class="section-title">3. Quarterly Trends · The Rise and Fall</div>
+  <div class="section-sub">How Instagram views shifted quarter-by-quarter</div>
+  
+  <div class="table-wrap">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Account</th>
+          <th style="text-align:right">Q1 2025</th>
+          <th style="text-align:right">Q2 2025</th>
+          <th style="text-align:right">Q3 2025</th>
+          <th style="text-align:right">Q4 2025</th>
+          <th style="text-align:right">Q1 2026</th>
+          <th style="text-align:right">Trend</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>🇮🇷 Persian</td><td class="right">518K</td><td class="right">10.4M</td><td class="right green">22.1M ⬆</td><td class="right yellow">4.4M</td><td class="right red">2.2M</td><td class="right red">Declining</td></tr>
+        <tr><td>🇺🇿 Uzbek</td><td class="right">966K</td><td class="right">361K</td><td class="right green">18.4M ⬆</td><td class="right">12M</td><td class="right yellow">5.7M</td><td class="right red">Declining</td></tr>
+        <tr><td>🇵🇰 Urdu</td><td class="right">4.8M</td><td class="right">6.6M</td><td class="right green">7.5M ⬆</td><td class="right">4.7M</td><td class="right red">2.3M</td><td class="right red">Declining</td></tr>
+        <tr><td>🇷🇺 Russian</td><td class="right">483K</td><td class="right green">6.9M ⬆</td><td class="right">4.5M</td><td class="right red">312K</td><td class="right yellow">1.2M</td><td class="right yellow">Volatile</td></tr>
+        <tr><td>🇧🇩 Bangla</td><td class="right">2.6M</td><td class="right">1.4M</td><td class="right green">2.9M ⬆</td><td class="right">1.4M</td><td class="right red">847K</td><td class="right red">Declining</td></tr>
+        <tr><td>🌍 Arabic</td><td class="right">269K</td><td class="right">1.3M</td><td class="right green">2.5M ⬆</td><td class="right">1.3M</td><td class="right red">361K</td><td class="right red">Declining</td></tr>
+        <tr><td>🇮🇳 Hindi</td><td class="right">5K</td><td class="right">302K</td><td class="right green">3.2M ⬆</td><td class="right">836K</td><td class="right red">285K</td><td class="right red">Declining</td></tr>
+        <tr><td>🇩🇪 Deutsch</td><td class="right">29K</td><td class="right green">578K ⬆</td><td class="right">482K</td><td class="right">159K</td><td class="right red">107K</td><td class="right red">Declining</td></tr>
+        <tr><td>🇫🇷 Français</td><td class="right">33K</td><td class="right green">61K ⬆</td><td class="right">64K</td><td class="right">47K</td><td class="right red">29K</td><td class="right red">Declining</td></tr>
+        <tr><td>🇪🇸 Español</td><td class="right">0</td><td class="right">2K</td><td class="right green">31K ⬆</td><td class="right">21K</td><td class="right yellow">16K</td><td class="right yellow">Softening</td></tr>
+        <tr style="border-top: 2px solid #ec4899;"><td style="font-weight:700">Network Total</td><td class="right">9.6M</td><td class="right">28M</td><td class="right green">61.7M ⬆</td><td class="right yellow">25.1M</td><td class="right red">13.1M</td><td class="right red">-79% from peak</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note">
+    <strong>The pattern:</strong> Every major page peaked in Q3 2025 (July-September) — exactly when Instagram pushed Reels heavily. Since Q4, we've been in steady decline. Q1 2026 views are 79% lower than peak. This happened simultaneously across all 11 pages, confirming it's an algorithm shift. Year-over-year, Q1 2026 (13.1M) is barely up from Q1 2025 (9.6M). Growth has stalled.
+  </div>
+</div>
+
+<!-- Engagement -->
+<div class="section">
+  <div class="section-title">4. Engagement Analysis</div>
+  <div class="section-sub">Engagement rate = (likes + comments + shares + saves) ÷ views × 100</div>
+  
+  <div class="table-wrap">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Page</th>
+          <th style="text-align:right">Views</th>
+          <th style="text-align:right">Engagement</th>
+          <th style="text-align:right">Share Rate</th>
+          <th style="text-align:right">Diagnosis</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>🇮🇳 Hindi</td><td class="right">4.6M</td><td class="right green">16.07%</td><td class="right green">5.60%</td><td class="right green">Premium audience · Most engaged</td></tr>
+        <tr><td>🇺🇿 Uzbek</td><td class="right">37.7M</td><td class="right green">11.63%</td><td class="right yellow">3.29%</td><td class="right green">Volume + engagement · Top tier</td></tr>
+        <tr><td>🇮🇷 Persian</td><td class="right">39.6M</td><td class="right green">10.56%</td><td class="right yellow">2.97%</td><td class="right green">Largest + deeply engaged</td></tr>
+        <tr><td>🇵🇰 Urdu</td><td class="right">26.1M</td><td class="right yellow">9.82%</td><td class="right yellow">2.82%</td><td class="right yellow">Strong across the board</td></tr>
+        <tr><td>🇷🇺 Russian</td><td class="right">13.5M</td><td class="right yellow">9.12%</td><td class="right">1.82%</td><td class="right yellow">Good engagement · Volatile growth</td></tr>
+        <tr><td>🇧🇩 Bangla</td><td class="right">9.2M</td><td class="right yellow">8.88%</td><td class="right">1.28%</td><td class="right yellow">Quality audience · Lower sharing</td></tr>
+        <tr><td>🌍 Arabic</td><td class="right">5.9M</td><td class="right">7.51%</td><td class="right">1.16%</td><td class="right">Solid · Room to grow engagement</td></tr>
+        <tr><td>🇩🇪 Deutsch</td><td class="right">1.4M</td><td class="right red">4.63%</td><td class="right red">0.48%</td><td class="right red">Low engagement · Content mismatch</td></tr>
+        <tr><td>🇫🇷 Français</td><td class="right">235K</td><td class="right red">4.42%</td><td class="right red">0.28%</td><td class="right red">Low reach + low engagement</td></tr>
+        <tr><td>🇪🇸 Español</td><td class="right">71K</td><td class="right red">4.36%</td><td class="right red">0.24%</td><td class="right red">Struggling · Needs new approach</td></tr>
+        <tr><td>🇮🇩 Indonesian</td><td class="right">24K</td><td class="right red">4.18%</td><td class="right red">0.08%</td><td class="right yellow">New page · Still learning</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note">
+    <strong>The engagement champions:</strong> Hindi leads the network with 16% engagement — almost 2x the next page. This means every Hindi post gets nearly twice the likes/shares per view that other pages do. This is audience quality the algorithm rewards. European pages all sit below 5% — content isn't connecting. Share rate is the #1 ranking signal in 2026, and Hindi's 5.6% share rate is exceptional.
+  </div>
+</div>
+
+<!-- Best Days -->
+<div class="section">
+  <div class="section-title">5. Best Posting Days</div>
+  <div class="section-sub">Top days per page based on average views from past year</div>
+  
+  <div class="table-wrap">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Page</th>
+          <th>Best Day</th>
+          <th>2nd Best</th>
+          <th>3rd Best</th>
+          <th>Avoid</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>🇮🇷 Persian</td><td class="green">Tuesday</td><td>Wednesday</td><td>Thursday</td><td class="red">Sunday</td></tr>
+        <tr><td>🇺🇿 Uzbek</td><td class="green">Wednesday</td><td>Tuesday</td><td>Friday</td><td class="red">Saturday</td></tr>
+        <tr><td>🇵🇰 Urdu</td><td class="green">Saturday</td><td>Thursday</td><td>Friday</td><td class="red">Sunday</td></tr>
+        <tr><td>🇷🇺 Russian</td><td class="green">Tuesday</td><td>Thursday</td><td>Friday</td><td class="red">Saturday</td></tr>
+        <tr><td>🇧🇩 Bangla</td><td class="green">Thursday</td><td>Wednesday</td><td>Friday</td><td class="red">Saturday</td></tr>
+        <tr><td>🌍 Arabic</td><td class="green">Friday</td><td>Saturday</td><td>Sunday</td><td class="red">Wednesday</td></tr>
+        <tr><td>🇮🇳 Hindi</td><td class="green">Saturday</td><td>Sunday</td><td>Monday</td><td class="red">Wednesday</td></tr>
+        <tr><td>🇮🇩 Indonesian</td><td class="green">Wednesday</td><td>Friday</td><td>Monday</td><td class="red">Saturday</td></tr>
+        <tr><td>🇩🇪 Deutsch</td><td class="green">Friday</td><td>Tuesday</td><td>Wednesday</td><td class="red">Monday</td></tr>
+        <tr><td>🇫🇷 Français</td><td class="green">Tuesday</td><td>Wednesday</td><td>Friday</td><td class="red">Thursday</td></tr>
+        <tr><td>🇪🇸 Español</td><td class="green">Wednesday</td><td>Friday</td><td>Saturday</td><td class="red">Monday</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Critical Issues -->
+<div class="section">
+  <div class="section-title">6. 🚨 Critical Issues</div>
+  <div class="section-sub">Problems specific to Instagram that need immediate attention</div>
+
+  <div class="issue">
+    <div class="issue-title">1. Network-wide 79% decline from Q3 2025 peak</div>
+    <div class="issue-text">61.7M views in Q3 2025 vs 13.1M in Q1 2026. Every major page dropped. This is an algorithm shift that happened across the board, not a content problem. Our Q3 strategy worked; our current strategy does not.</div>
+  </div>
+
+  <div class="issue">
+    <div class="issue-title">2. Persian dropped 90% from peak (22.1M → 2.2M)</div>
+    <div class="issue-text">Our largest page fell hardest. Persian went from 22M in Q3 2025 to 2.2M in Q1 2026. This single decline accounts for nearly half the network's total drop. Must diagnose and fix immediately.</div>
+  </div>
+
+  <div class="issue">
+    <div class="issue-title">3. European pages engagement below 5% (Deutsch, Français, Español)</div>
+    <div class="issue-text">All three European pages have engagement rates under 5%, compared to network average of 10%. Low engagement rate = algorithm won't push content. We've posted 1,235 posts combined on these pages with minimal return.</div>
+  </div>
+
+  <div class="issue">
+    <div class="issue-title">4. Hindi volume is far below its potential</div>
+    <div class="issue-text">Hindi has 16.07% engagement rate (best in network by 4.5%) but only 4.6M views — less than 1/8 of Persian. Audience signals say "push more content" but we're treating it as a mid-tier page. We're leaving millions of views on the table.</div>
+  </div>
+
+  <div class="issue">
+    <div class="issue-title">5. Posting volume hasn't changed but views halved</div>
+    <div class="issue-text">We're publishing 350-400 posts/month across the network just like we did in Q3 2025, but getting a fraction of the views. The algorithm has deprioritized us. Continuing to post the same volume without changing strategy wastes creative resources.</div>
+  </div>
+
+  <div class="issue">
+    <div class="issue-title">6. Share rate on European pages below 0.5%</div>
+    <div class="issue-text">Instagram's #1 ranking signal in 2026 is DM shares. European pages have share rates under 0.5% (Hindi has 5.6%). Without shares, Instagram won't show content to non-followers. This is why European pages can't grow.</div>
+  </div>
+
+  <div class="issue">
+    <div class="issue-title">7. Q1 2026 barely grew year-over-year (13.1M vs 9.6M in Q1 2025)</div>
+    <div class="issue-text">Despite publishing more posts, more languages, and having Indonesian added — Q1 2026 is only 36% bigger than Q1 2025. Network growth is effectively frozen. Without a strategy reset, Q2 could be flat or worse.</div>
+  </div>
+</div>
+
+<!-- Wins -->
+<div class="section">
+  <div class="section-title">7. ✅ What's Working on Instagram</div>
+  <div class="section-sub">Wins to double down on</div>
+
+  <div class="win">
+    <div class="win-title">1. Persian + Uzbek = 77M views (56% of network)</div>
+    <div class="win-text">Two pages alone generated over half of all Instagram views. Nearly 40M views each over 14 months. Whatever content strategy works here is a proven formula — study Jul-Sep 2025 and replicate.</div>
+  </div>
+
+  <div class="win">
+    <div class="win-title">2. Hindi has best engagement rate in network (16.07%)</div>
+    <div class="win-text">Every Hindi post gets significantly more likes, comments, shares, and saves per view than any other page. This is a premium audience — harder to build than views, and the foundation for long-term growth.</div>
+  </div>
+
+  <div class="win">
+    <div class="win-title">3. 4.85M total shares over 14 months</div>
+    <div class="win-text">Shares are Instagram's #1 ranking signal. The network has earned nearly 5M shares. Persian (1.18M) and Uzbek (1.24M) alone generate millions of new reach opportunities every month.</div>
+  </div>
+
+  <div class="win">
+    <div class="win-title">4. Uzbek has 11.63% engagement at scale (37.7M views)</div>
+    <div class="win-text">Most large pages have lower engagement as they grow. Uzbek maintained double-digit engagement despite hitting 37.7M views. This is a rare combination and the sign of a strong content-audience fit.</div>
+  </div>
+
+  <div class="win">
+    <div class="win-title">5. Russian shows biggest bounce-back potential</div>
+    <div class="win-text">Russian went from 483K in Q1 2025 to 6.9M in Q2 2025 — a 14x jump in one quarter. The audience responds fast when content clicks. Q1 2026 is already trending back up (1.2M vs 312K in Q4).</div>
+  </div>
+
+  <div class="win">
+    <div class="win-title">6. Deutsch is still the best European page (1.4M views)</div>
+    <div class="win-text">Despite low engagement rate, Deutsch delivers 1.4M views — more than French and Spanish combined. German-speaking Muslim audience on Instagram is the largest European opportunity.</div>
+  </div>
+
+  <div class="win">
+    <div class="win-title">7. 138M total views across 14 months</div>
+    <div class="win-text">Even with the Q1 2026 decline, Instagram remains the network's #1 platform by a wide margin. Average 9.8M views/month sustained. Significant Islamic content platform with real audience loyalty.</div>
+  </div>
+</div>
+
+<!-- Action Plan -->
+<div class="section">
+  <div class="section-title">8. 💡 Instagram Action Plan · May – July</div>
+  <div class="section-sub">Instagram-specific suggestions for the next 3 months</div>
+
+  <div class="suggest">
+    <div class="suggest-title">1. Reverse engineer the Q3 2025 peak</div>
+    <div class="suggest-text">Pull our top 20 Q3 2025 viral posts and top 20 Q1 2026 flops. Compare format, length, hook, theme, CTAs, posting time. Find what changed. This analysis alone could unlock the solution.</div>
+  </div>
+
+  <div class="suggest">
+    <div class="suggest-title">2. Reduce posting from 7 to 5 posts/week per page</div>
+    <div class="suggest-text">Algorithm rewards retention + shares now, not volume. Post fewer, better Reels (45-90 sec, strong hook, subtitles, DM-share CTA). Let the creative team make each post count. Focus on quality over quantity.</div>
+  </div>
+
+  <div class="suggest">
+    <div class="suggest-title">3. Scale Hindi to 7 posts/week immediately</div>
+    <div class="suggest-text">16% engagement rate says the audience wants more. Hindi should be a top 3 page by July. Focus on revert stories, Prophet stories, and Trinity-refuting content (proven themes).</div>
+  </div>
+
+  <div class="suggest">
+    <div class="suggest-title">4. Build DM-share content series</div>
+    <div class="suggest-text">Every Reel should have an explicit CTA: "Send this to your brother", "Tag someone who needs to see this". Revert stories, miracle moments, and Quran facts perform best. This is the #1 ranking signal in 2026.</div>
+  </div>
+
+  <div class="suggest">
+    <div class="suggest-title">5. Stop copying Facebook content to Instagram</div>
+    <div class="suggest-text">IG and FB audiences are completely different. Uzbek crushes IG with short punchy Reels; Bangla/Urdu crush FB with 60-90s storytelling. Stop treating them as one platform. Design Instagram content specifically for vertical 15-45s Reels.</div>
+  </div>
+
+  <div class="suggest">
+    <div class="suggest-title">6. Reduce European page posting to 3 posts/week each</div>
+    <div class="suggest-text">Deutsch, Français, Español combined bring 1.7M views out of 138M total. We're spending creative team time for 1.2% of results. Cut frequency, test new content formats, measure after 60 days.</div>
+  </div>
+
+  <div class="suggest">
+    <div class="suggest-title">7. Optimize Reel length to 45-90 seconds</div>
+    <div class="suggest-text">Data shows best reach sweet spot is 45-90s on Instagram. Most of our Reels are too short (under 30s). Longer Reels with high retention are now favored by the algorithm.</div>
+  </div>
+
+  <div class="suggest">
+    <div class="suggest-title">8. Test carousel posts for declining pages</div>
+    <div class="suggest-text">Carousel posts have 33K+ average views vs 29K for Reels. When Reels aren't getting pushed, carousels can fill the gap. Try 1 carousel/week on Persian, Urdu, Arabic.</div>
+  </div>
+
+  <div class="suggest">
+    <div class="suggest-title">9. Post Persian on Tuesdays, Urdu on Saturdays, Hindi on weekends</div>
+    <div class="suggest-text">Save strongest content for peak days. Persian Tuesday (highest average), Urdu Saturday (highest average), Hindi Saturday-Sunday. Auto-schedule in Meta Business Suite.</div>
+  </div>
+
+  <div class="suggest">
+    <div class="suggest-title">10. Add subtitles from frame 1 on all Reels</div>
+    <div class="suggest-text">Most Instagram users watch with sound off. Our content is all audio-first (revert stories, lectures). Without frame-1 subtitles, we lose half our viewers in the first 3 seconds. Non-negotiable for May onwards.</div>
+  </div>
+</div>
+
+<!-- May-July Goal -->
+<div class="section">
+  <div class="section-title">9. 🎯 May – July 2026 Goal</div>
+  <div class="section-sub">Instagram-specific view target for the next 3 months</div>
+  
+  <div class="kpi-grid">
+    <div class="kpi hero">
+      <div class="kpi-label">Network Goal</div>
+      <div class="kpi-value">23.3M</div>
+      <div class="kpi-sub">Total views · May-July 2026</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Jan-Apr Baseline</div>
+      <div class="kpi-value">19M</div>
+      <div class="kpi-sub">From Meta Insights</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Growth Target</div>
+      <div class="kpi-value" style="color:#4ade80">+23%</div>
+      <div class="kpi-sub">Modest rebound from decline</div>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Page</th>
+          <th style="text-align:right">Jan-Apr actual</th>
+          <th style="text-align:right">May-Jul goal</th>
+          <th style="text-align:right">Growth</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>🇺🇿 Uzbek</td><td class="right">9.3M</td><td class="right green">10M</td><td class="right">+8%</td></tr>
+        <tr><td>🇵🇰 Urdu</td><td class="right">2.8M</td><td class="right green">4M</td><td class="right">+43%</td></tr>
+        <tr><td>🇮🇷 Persian</td><td class="right">2.9M</td><td class="right green">3.2M</td><td class="right">+10%</td></tr>
+        <tr><td>🇷🇺 Russian</td><td class="right">1.7M</td><td class="right green">2M</td><td class="right">+18%</td></tr>
+        <tr><td>🌍 Arabic</td><td class="right">675K</td><td class="right green">1.5M</td><td class="right">+122%</td></tr>
+        <tr><td>🇧🇩 Bangla</td><td class="right">1M</td><td class="right green">1.25M</td><td class="right">+25%</td></tr>
+        <tr><td>🇮🇳 Hindi</td><td class="right">415K</td><td class="right green">1M</td><td class="right">+141%</td></tr>
+        <tr><td>🇩🇪 Deutsch</td><td class="right">144K</td><td class="right green">170K</td><td class="right">+18%</td></tr>
+        <tr><td>🇫🇷 Français</td><td class="right">32K</td><td class="right green">52K</td><td class="right">+63%</td></tr>
+        <tr><td>🇪🇸 Español</td><td class="right">18K</td><td class="right green">31K</td><td class="right">+72%</td></tr>
+        <tr><td>🇮🇩 Indonesian</td><td class="right">—</td><td class="right green">50K</td><td class="right">new page</td></tr>
+        <tr style="border-top: 2px solid #ec4899;"><td style="font-weight:700">Total</td><td class="right">19M</td><td class="right green">23.3M</td><td class="right green">+23%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note">
+    <strong>Reminder:</strong> Goal = views that NEW posts published in May-July will earn from Meta Insights. Old post views count as bonus on top. Top 4 pages (Uzbek, Urdu, Persian, Russian) only need 8-43% growth. Hindi and Arabic have bigger % targets because we're scaling them — these are our biggest opportunities for May-July.
+  </div>
+</div>
+
+<div class="footer">
+  Towards Eternity Network · Instagram Performance Report · 14-Month Analysis · Generated April 18, 2026
+</div>
+
+</div>
+</body>
+</html>
